@@ -1,0 +1,2 @@
+"""Finance insight copilot package."""
+
